@@ -1,0 +1,3 @@
+If you want to help with translation, then:
+1) Go to https://crowdin.com/project/classic-sidebar and start translating.
+2) If all is ready, then make a pull request with modified files: [translators.properties](https://github.com/hawkeye116477/CS/blob/master/src/content/translators.properties) (write here your (nick)name) and [locales.manifest](https://github.com/hawkeye116477/CS/blob/master/src/locales.manifest) (uncomment your language). Alternatively you can just write on https://www.reddit.com/r/ClassicSidebar your language and (nick)name.
